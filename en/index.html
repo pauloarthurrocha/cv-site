@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paulo Arthur Rocha — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0F172A;
+    --ink-soft: #334155;
+    --ink-mute: #64748B;
+    --accent: #059669;
+    --rule: #E2E8F0;
+    --bg: #FFFFFF;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #F1F5F9;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--ink);
+    font-size: 10.5pt;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 56px 64px;
+    background: var(--bg);
+    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+  }
+
+  header.cv-header {
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 14px;
+    margin-bottom: 22px;
+  }
+
+  h1 {
+    font-size: 26pt;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    margin: 0 0 4px 0;
+    color: var(--ink);
+  }
+
+  .target-role {
+    font-size: 11pt;
+    font-weight: 600;
+    color: var(--accent);
+    margin: 0 0 10px 0;
+    letter-spacing: 0.005em;
+  }
+
+  .contact {
+    font-size: 9.5pt;
+    color: var(--ink-soft);
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  .contact a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--ink-mute);
+  }
+
+  .contact .sep {
+    color: var(--ink-mute);
+    margin: 0 6px;
+  }
+
+  section {
+    margin-top: 22px;
+  }
+
+  h2 {
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 4px;
+    margin: 0 0 12px 0;
+  }
+
+  .summary {
+    font-size: 10.5pt;
+    color: var(--ink-soft);
+    margin: 0;
+    line-height: 1.55;
+  }
+
+  .summary strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  article {
+    margin-bottom: 16px;
+    page-break-inside: avoid;
+  }
+
+  article:last-child {
+    margin-bottom: 0;
+  }
+
+  .role-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 2px;
+  }
+
+  .role-title {
+    font-size: 11pt;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .role-title .company {
+    font-weight: 500;
+    color: var(--ink-soft);
+  }
+
+  .role-meta {
+    font-size: 9pt;
+    color: var(--ink-mute);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .location {
+    font-size: 9pt;
+    color: var(--ink-mute);
+    margin: 0 0 6px 0;
+    font-style: italic;
+  }
+
+  .role-context {
+    font-size: 10pt;
+    color: var(--ink-soft);
+    margin: 4px 0 6px 0;
+    line-height: 1.5;
+  }
+
+  ul.bullets {
+    margin: 4px 0 6px 0;
+    padding-left: 18px;
+    list-style: none;
+  }
+
+  ul.bullets li {
+    position: relative;
+    padding-left: 4px;
+    margin-bottom: 3px;
+    font-size: 10pt;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+
+  ul.bullets li::before {
+    content: "▸";
+    position: absolute;
+    left: -14px;
+    color: var(--accent);
+    font-size: 10pt;
+  }
+
+  ul.bullets li strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .stack-line {
+    font-size: 9pt;
+    color: var(--ink-mute);
+    margin: 4px 0 0 0;
+    line-height: 1.5;
+  }
+
+  .stack-line strong {
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+
+  .project-title {
+    font-size: 10.5pt;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 0 0 2px 0;
+  }
+
+  .project-title .status {
+    font-weight: 400;
+    color: var(--ink-mute);
+    font-size: 9pt;
+    font-style: italic;
+  }
+
+  .project-desc {
+    font-size: 10pt;
+    color: var(--ink-soft);
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  .project-desc .stack {
+    color: var(--ink-mute);
+    font-size: 9pt;
+  }
+
+  .workflow-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .workflow-list li {
+    font-size: 10pt;
+    color: var(--ink-soft);
+    margin-bottom: 5px;
+    line-height: 1.5;
+    padding-left: 14px;
+    position: relative;
+  }
+
+  .workflow-list li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .workflow-list li strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .edu-entry {
+    margin-bottom: 12px;
+  }
+
+  .edu-entry:last-child {
+    margin-bottom: 0;
+  }
+
+  .edu-title {
+    font-size: 10.5pt;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 0 0 1px 0;
+  }
+
+  .edu-meta {
+    font-size: 9.5pt;
+    color: var(--ink-mute);
+    margin: 0 0 3px 0;
+  }
+
+  .edu-courses {
+    font-size: 9.5pt;
+    color: var(--ink-soft);
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  .edu-courses strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .stack-grid dl {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 4px 16px;
+    font-size: 9.5pt;
+    line-height: 1.5;
+  }
+
+  .stack-grid dt {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .stack-grid dd {
+    margin: 0;
+    color: var(--ink-soft);
+  }
+
+  .lang-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 10pt;
+    color: var(--ink-soft);
+  }
+
+  .lang-list li {
+    margin-bottom: 3px;
+  }
+
+  .lang-list strong {
+    color: var(--ink);
+    font-weight: 600;
+    display: inline-block;
+    min-width: 110px;
+  }
+
+  @media print {
+    html, body {
+      background: white;
+      font-size: 9.5pt;
+    }
+
+    .page {
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+    }
+
+    @page {
+      size: A4;
+      margin: 14mm 16mm;
+    }
+
+    h1 { font-size: 22pt; }
+    h2 { font-size: 10pt; }
+
+    article, .edu-entry {
+      page-break-inside: avoid;
+    }
+
+    section {
+      page-break-inside: auto;
+    }
+
+    a {
+      color: var(--ink) !important;
+      text-decoration: none !important;
+      border-bottom: none !important;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="cv-header">
+  <h1>Paulo Arthur Rocha</h1>
+  <p class="target-role">Cloud · Platform · DevOps Engineer · AI-First Builder</p>
+  <p class="contact">
+    João Pessoa, Brazil · Open to remote · Available for international relocation<span class="sep">·</span>
+    +55 (83) 99661-0892<span class="sep">·</span>
+    <a href="mailto:paulo.arthur.rocha@gmail.com">paulo.arthur.rocha@gmail.com</a><span class="sep">·</span>
+    <a href="https://linkedin.com/in/pauloarthurrocha">linkedin.com/in/pauloarthurrocha</a><span class="sep">·</span>
+    <a href="https://github.com/pauloarthurrocha">github.com/pauloarthurrocha</a>
+  </p>
+</header>
+
+<section id="summary">
+  <h2>Professional Summary</h2>
+  <p class="summary">
+    IT professional with 7+ years of experience and a Postgraduate degree in <strong>IT Infrastructure Architecture</strong> (Cloud Architecture, Cloud Automation, Virtualization). Working in critical government environments — operating a metropolitan fiber optic network and leading the physical-to-cloud migration of the PEC System (Electronic Citizen Health Record). Building in parallel in <strong>Full-Stack and AI Engineering</strong> with real multi-LLM workflows (AionUI, OpenCode, NotebookLM Context Kit). Author of <strong>OneManAgency</strong> — open-source AI agent orchestration framework published on npm. Open to remote/hybrid roles as Cloud Engineer, Platform Engineer, DevOps Engineer, AI Engineer, or Backend Engineer (Python).
+  </p>
+</section>
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+
+  <article>
+    <div class="role-line">
+      <div class="role-title">Network & Infrastructure Engineer <span class="company">— INOVATEC-JP</span></div>
+      <div class="role-meta">Feb 2025 — Present</div>
+    </div>
+    <p class="location">João Pessoa, Brazil · Hybrid</p>
+    <p class="role-context">Operation and maintenance of a metropolitan fiber optic network in a critical government environment (UMTI/City Hall of João Pessoa, POLAN project), connecting dozens of public units in ring topology.</p>
+    <ul class="bullets">
+      <li>Operate and troubleshoot metropolitan network in ring topology, interconnecting the city's main POPs with high availability requirements.</li>
+      <li>Provisioned and managed ZTE C650 OLTs via CLI and NetNumen platform with advanced XGS-PON, GPON, and FTTX configuration.</li>
+      <li>Administered MikroTik routers (RouterOS) with OSPF dynamic routing, VLAN segmentation, and recursive route scripts for automatic failover.</li>
+      <li>Maintained continuous documentation of physical and logical infrastructure in NetBox (DCIM), facilitating troubleshooting and expansion planning.</li>
+      <li>Implemented cybersecurity best practices aligned with LGPD: access control, data protection, and incident response support.</li>
+      <li>Automated operational tasks with Bash and Python scripts.</li>
+    </ul>
+    <p class="stack-line"><strong>Technologies:</strong> MikroTik RouterOS · OSPF · VLANs · ZTE C650 OLT/ONU · NetNumen · NetBox · Linux · Bash · Python</p>
+  </article>
+
+  <article>
+    <div class="role-line">
+      <div class="role-title">Cloud & Network Operations Analyst <span class="company">— Foco Comércio e Serviços</span></div>
+      <div class="role-meta">Jul 2021 — Mar 2025</div>
+    </div>
+    <p class="location">João Pessoa, Brazil · Hybrid</p>
+    <p class="role-context">Responsible for the network infrastructure and cloud environment hosting the PEC System (Electronic Citizen Health Record) — critical public health system used across dozens of health units in the municipality.</p>
+    <ul class="bullets">
+      <li><strong>Led the migration of physical servers to cloud environment</strong> (Windows Server), modernizing public health infrastructure and impacting thousands of citizens' healthcare access.</li>
+      <li>Managed production cloud server: availability monitoring, data integrity, backups, updates, and performance optimization.</li>
+      <li>Provided N2/N3 technical support for the PEC System: installation, configuration, advanced troubleshooting, and incident resolution with end users.</li>
+      <li>Managed database operations, functionality testing, and release validation before production deployment.</li>
+      <li>Conducted training sessions focused on information security, data protection, and LGPD compliance.</li>
+    </ul>
+    <p class="stack-line"><strong>Technologies:</strong> Windows Server · Cloud Computing · Active Directory · Networking · SQL · Backup & Recovery</p>
+  </article>
+
+  <article>
+    <div class="role-line">
+      <div class="role-title">Backend Developer (Trainee) <span class="company">— Flag Lab — Innovation Factory</span></div>
+      <div class="role-meta">Nov 2020 — Feb 2021</div>
+    </div>
+    <p class="location">João Pessoa, Brazil · Remote</p>
+    <p class="role-context">Trainee program in backend development for custom enterprise systems, participating in the full development cycle from requirements gathering to delivery.</p>
+    <ul class="bullets">
+      <li>Developed REST APIs in Java + Spring Boot for enterprise environments.</li>
+      <li>Contributed to NestJS (Node.js / TypeScript) microservices and integrations.</li>
+      <li>Participated in the full cycle: requirements analysis, modeling, implementation, testing, and deployment.</li>
+    </ul>
+    <p class="stack-line"><strong>Technologies:</strong> Java · Spring Boot · NestJS · Node.js · TypeScript · REST APIs · Git · PostgreSQL</p>
+  </article>
+
+  <article>
+    <div class="role-line">
+      <div class="role-title">Technical Support Specialist (E-commerce) <span class="company">— Lioncore Digital Business (CartX)</span></div>
+      <div class="role-meta">Jul 2020 — Sep 2020</div>
+    </div>
+    <p class="location">Remote · Brazil</p>
+    <p class="role-context">Specialized technical support for merchants on a SaaS e-commerce platform, acting as a bridge between clients and the product team.</p>
+    <ul class="bullets">
+      <li>Provided direct support to merchants for store configuration and operations on the CartX platform.</li>
+      <li>Troubleshot store configurations, payment integrations, and operational workflows.</li>
+      <li>Collected structured client feedback and validated releases before production (assisted QA).</li>
+    </ul>
+  </article>
+
+  <article>
+    <div class="role-line">
+      <div class="role-title">IT Support Analyst (N1/N2) <span class="company">— Softcom Technology</span></div>
+      <div class="role-meta">Sep 2018 — Mar 2020</div>
+    </div>
+    <p class="location">João Pessoa, Brazil · On-site/Remote</p>
+    <p class="role-context">N1/N2 technical support for enterprise clients: software and hardware installation, configuration, and maintenance with structured escalation when needed.</p>
+    <ul class="bullets">
+      <li>Installed, configured, and maintained enterprise software and hardware for business clients.</li>
+      <li>Troubleshot incidents at first and second level support.</li>
+      <li>Trained end users on data protection and proper system usage.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="projects">
+  <h2>Projects & Initiatives</h2>
+
+  <article>
+    <p class="project-title">ScrapeFlow <span class="status">— Competitive Intelligence SaaS (published at <a href="https://scrapeflow.app">scrapeflow.app</a>, continuously evolving)</span></p>
+    <p class="project-desc">
+      SaaS platform for digital affiliates and traffic managers: competitor creative monitoring on Meta Ads, structural landing page analysis, and Swipe File organization. Split-tier architecture on Oracle Cloud Always Free (two ARM64 VPS in private VCN). Vector embeddings via Gemini, billing with AbacatePay/Pix, reinforced authentication (bcrypt + JWT), paywall middleware, raw body webhooks, day-zero observability.
+      <br><span class="stack"><strong>Technologies:</strong> Next.js 16 · FastAPI · Python · PostgreSQL · pgvector · Redis · ARQ · Docker · Coolify · OCI · GitHub Actions · Sentry · PostHog</span>
+    </p>
+  </article>
+
+  <article>
+    <p class="project-title">OneManAgency <span class="status">— open-source framework published on npm (v4.1.0, MIT)</span></p>
+    <p class="project-desc">
+      Opinionated framework for AI agent orchestration across any IDE. Turns Claude Code, Cursor, OpenCode, Windsurf, Aider, and 8+ IDEs into a full software factory with 17 specialized personas. Context Engineering (state persisted on disk), PIV Loop (Plan-Implement-Validate with /clear between phases), 3-gate Review Triad (CEO-Eng-Design), TDD Iron Law for backend. 9 tested playbooks (SaaS, landing page, Python automation, mobile, WhatsApp chatbot). Cross-IDE, offline-first.
+      <br><span class="stack"><strong>Technologies:</strong> Node.js (CLI) · Python · MCP (Context7, Playwright, Sequential Thinking, Memory) · Skills System · npm</span>
+    </p>
+  </article>
+
+  <article>
+    <p class="project-title">Personal EAD Platform <span class="status">— serverless architecture technical project</span></p>
+    <p class="project-desc">
+      Personal study organization project exploring 100% serverless architecture with zero-cost video streaming. Hono proxy with JWT guard, cache layer, and HTTP 206 streaming (Range Requests); Google Drive as video CDN; Supabase with mandatory RLS; Vidstack as player.
+      <br><span class="stack"><strong>Technologies:</strong> Next.js 16 · Hono · Node.js · Vercel · Google Cloud Run · Supabase RLS · Vidstack</span>
+    </p>
+  </article>
+
+  <article>
+    <p class="project-title">WhatsApp + Meta Ads Sales Automation <span class="status">— in development, collaborative project with partners</span></p>
+    <p class="project-desc">
+      Multi-tenant SaaS system for sales automation via WhatsApp + Meta Ads. Kanban CRM, multi-tenant with isolated databases per client, AI bot with frustration detection and human handoff, humanized message sequences, and A/B testing.
+      <br><span class="stack"><strong>Technologies:</strong> Flask · Python · SQLite (WAL) · Evolution API v2 · Google Gemini · Docker · Traefik · n8n · GitHub Actions</span>
+    </p>
+  </article>
+
+  <article>
+    <p class="project-title">Multi-Tenant ERP <span class="status">— in planning</span></p>
+    <p class="project-desc">
+      Management system for business owners focused on operational simplicity without fiscal complexity — white-label model prepared for multi-client resale.
+    </p>
+  </article>
+</section>
+
+<section id="workflow">
+  <h2>AI-First Development Workflow</h2>
+  <p class="summary" style="margin-bottom: 8px;">Technical operation based on engineering systems, not casual tool usage:</p>
+  <ul class="workflow-list">
+    <li><strong>Agent orchestration via AionUI</strong> across multiple parallel terminals.</li>
+    <li><strong>Heterogeneous multi-LLM strategy via OpenCode</strong> with models like DeepSeek, Xiaomi MiMo V2.5 Pro (builder program access), Google Gemini, and Claude — explicit fallback by cost, latency, and capability.</li>
+    <li><strong>Versioned NotebookLM Context Kit</strong> with Repomix snapshots for persistent cross-session context.</li>
+    <li><strong>Batch-based prompts via docs-gate</strong> for coordinating production code changes.</li>
+    <li>Claude Code (CLI) for surgical operations, Antigravity Desktop for agentic execution, Perplexity for technical research.</li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="edu-entry">
+    <p class="edu-title">Postgraduate Certificate — IT Infrastructure Architecture & Management</p>
+    <p class="edu-meta">Universidade Pitágoras Unopar Anhanguera · September 2025 · 360 hours · Focus: Cloud Architecture, Cloud Automation, Virtualization, Datacenter Management</p>
+  </div>
+
+  <div class="edu-entry">
+    <p class="edu-title">Bachelor's Degree in Systems Analysis & Development</p>
+    <p class="edu-meta">Universidade Estácio de Sá · July 2022</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="stack-grid">
+    <dl>
+      <dt>Cloud & Infrastructure</dt>
+      <dd>Oracle Cloud (OCI) · Google Cloud Run · Vercel · Hetzner · Docker · Coolify · GitHub Actions · CI/CD · Cloudflare · Linux</dd>
+
+      <dt>Backend</dt>
+      <dd>FastAPI · Flask · Python · SQLAlchemy · Pydantic · Hono · Node.js · Java · Spring Boot · NestJS · REST APIs</dd>
+
+      <dt>Frontend</dt>
+      <dd>Next.js 16 · React 19 · TypeScript · Tailwind v4 · shadcn/ui · Framer Motion</dd>
+
+      <dt>Databases</dt>
+      <dd>PostgreSQL 16 · pgvector · SQLite (WAL) · Redis · ARQ · Supabase RLS · SQL</dd>
+
+      <dt>AI & LLMs</dt>
+      <dd>Multi-LLM Orchestration · Google Gemini SDK · DeepSeek · Xiaomi MiMo · Claude Code · MCP (Model Context Protocol) · RAG · Embeddings · Vector Databases · AionUI · OpenCode · n8n · Dify</dd>
+
+      <dt>Networking</dt>
+      <dd>OSPF · MikroTik RouterOS · ZTE C650 OLT/ONU · NetNumen · NetBox · VLANs · GPON / XGS-PON / FTTX</dd>
+
+      <dt>Observability</dt>
+      <dd>Sentry · PostHog · GitHub Actions CI/CD</dd>
+
+      <dt>Payments</dt>
+      <dd>Stripe · AbacatePay · Asaas</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="languages">
+  <h2>Languages</h2>
+  <ul class="lang-list">
+    <li><strong>Portuguese</strong> Native</li>
+    <li><strong>English</strong> Intermediate (B2) — technical reading and conversational</li>
+  </ul>
+</section>
+
+</div>
+</body>
+</html>
