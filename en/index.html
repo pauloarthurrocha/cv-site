@@ -4,358 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Paulo Arthur Rocha — Resume</title>
+<meta name="description" content="Resume of Paulo Arthur Rocha — Cloud · Platform · DevOps Engineer · AI-First Builder. Open to remote, available for international relocation.">
+<meta property="og:title" content="Paulo Arthur Rocha — Resume (EN-US)">
+<meta property="og:description" content="Cloud · Platform · DevOps Engineer · AI-First Builder">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pauloarthurrocha.github.io/cv-site/en/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --ink: #0F172A;
-    --ink-soft: #334155;
-    --ink-mute: #64748B;
-    --accent: #059669;
-    --rule: #E2E8F0;
-    --bg: #FFFFFF;
-  }
-
-  * { box-sizing: border-box; }
-
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: #F1F5F9;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    color: var(--ink);
-    font-size: 10.5pt;
-    line-height: 1.45;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .page {
-    max-width: 800px;
-    margin: 24px auto;
-    padding: 56px 64px;
-    background: var(--bg);
-    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
-  }
-
-  header.cv-header {
-    border-bottom: 2px solid var(--ink);
-    padding-bottom: 14px;
-    margin-bottom: 22px;
-  }
-
-  h1 {
-    font-size: 26pt;
-    font-weight: 700;
-    letter-spacing: -0.015em;
-    margin: 0 0 4px 0;
-    color: var(--ink);
-  }
-
-  .target-role {
-    font-size: 11pt;
-    font-weight: 600;
-    color: var(--accent);
-    margin: 0 0 10px 0;
-    letter-spacing: 0.005em;
-  }
-
-  .contact {
-    font-size: 9.5pt;
-    color: var(--ink-soft);
-    margin: 0;
-    line-height: 1.6;
-  }
-
-  .contact a {
-    color: var(--ink-soft);
-    text-decoration: none;
-    border-bottom: 1px dotted var(--ink-mute);
-  }
-
-  .contact .sep {
-    color: var(--ink-mute);
-    margin: 0 6px;
-  }
-
-  section {
-    margin-top: 22px;
-  }
-
-  h2 {
-    font-size: 11pt;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ink);
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 4px;
-    margin: 0 0 12px 0;
-  }
-
-  .summary {
-    font-size: 10.5pt;
-    color: var(--ink-soft);
-    margin: 0;
-    line-height: 1.55;
-  }
-
-  .summary strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  article {
-    margin-bottom: 16px;
-    page-break-inside: avoid;
-  }
-
-  article:last-child {
-    margin-bottom: 0;
-  }
-
-  .role-line {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    margin-bottom: 2px;
-  }
-
-  .role-title {
-    font-size: 11pt;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .role-title .company {
-    font-weight: 500;
-    color: var(--ink-soft);
-  }
-
-  .role-meta {
-    font-size: 9pt;
-    color: var(--ink-mute);
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .location {
-    font-size: 9pt;
-    color: var(--ink-mute);
-    margin: 0 0 6px 0;
-    font-style: italic;
-  }
-
-  .role-context {
-    font-size: 10pt;
-    color: var(--ink-soft);
-    margin: 4px 0 6px 0;
-    line-height: 1.5;
-  }
-
-  ul.bullets {
-    margin: 4px 0 6px 0;
-    padding-left: 18px;
-    list-style: none;
-  }
-
-  ul.bullets li {
-    position: relative;
-    padding-left: 4px;
-    margin-bottom: 3px;
-    font-size: 10pt;
-    color: var(--ink-soft);
-    line-height: 1.5;
-  }
-
-  ul.bullets li::before {
-    content: "▸";
-    position: absolute;
-    left: -14px;
-    color: var(--accent);
-    font-size: 10pt;
-  }
-
-  ul.bullets li strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  .stack-line {
-    font-size: 9pt;
-    color: var(--ink-mute);
-    margin: 4px 0 0 0;
-    line-height: 1.5;
-  }
-
-  .stack-line strong {
-    color: var(--ink-soft);
-    font-weight: 600;
-  }
-
-  .project-title {
-    font-size: 10.5pt;
-    font-weight: 600;
-    color: var(--ink);
-    margin: 0 0 2px 0;
-  }
-
-  .project-title .status {
-    font-weight: 400;
-    color: var(--ink-mute);
-    font-size: 9pt;
-    font-style: italic;
-  }
-
-  .project-desc {
-    font-size: 10pt;
-    color: var(--ink-soft);
-    margin: 0;
-    line-height: 1.5;
-  }
-
-  .project-desc .stack {
-    color: var(--ink-mute);
-    font-size: 9pt;
-  }
-
-  .workflow-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .workflow-list li {
-    font-size: 10pt;
-    color: var(--ink-soft);
-    margin-bottom: 5px;
-    line-height: 1.5;
-    padding-left: 14px;
-    position: relative;
-  }
-
-  .workflow-list li::before {
-    content: "→";
-    position: absolute;
-    left: 0;
-    color: var(--accent);
-    font-weight: 600;
-  }
-
-  .workflow-list li strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  .edu-entry {
-    margin-bottom: 12px;
-  }
-
-  .edu-entry:last-child {
-    margin-bottom: 0;
-  }
-
-  .edu-title {
-    font-size: 10.5pt;
-    font-weight: 600;
-    color: var(--ink);
-    margin: 0 0 1px 0;
-  }
-
-  .edu-meta {
-    font-size: 9.5pt;
-    color: var(--ink-mute);
-    margin: 0 0 3px 0;
-  }
-
-  .edu-courses {
-    font-size: 9.5pt;
-    color: var(--ink-soft);
-    margin: 0;
-    line-height: 1.5;
-  }
-
-  .edu-courses strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  .stack-grid dl {
-    margin: 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: 180px 1fr;
-    gap: 4px 16px;
-    font-size: 9.5pt;
-    line-height: 1.5;
-  }
-
-  .stack-grid dt {
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .stack-grid dd {
-    margin: 0;
-    color: var(--ink-soft);
-  }
-
-  .lang-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    font-size: 10pt;
-    color: var(--ink-soft);
-  }
-
-  .lang-list li {
-    margin-bottom: 3px;
-  }
-
-  .lang-list strong {
-    color: var(--ink);
-    font-weight: 600;
-    display: inline-block;
-    min-width: 110px;
-  }
-
-  @media print {
-    html, body {
-      background: white;
-      font-size: 9.5pt;
-    }
-
-    .page {
-      max-width: 100%;
-      margin: 0;
-      padding: 0;
-      box-shadow: none;
-    }
-
-    @page {
-      size: A4;
-      margin: 14mm 16mm;
-    }
-
-    h1 { font-size: 22pt; }
-    h2 { font-size: 10pt; }
-
-    article, .edu-entry {
-      page-break-inside: avoid;
-    }
-
-    section {
-      page-break-inside: auto;
-    }
-
-    a {
-      color: var(--ink) !important;
-      text-decoration: none !important;
-      border-bottom: none !important;
-    }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 <div class="page">
@@ -390,12 +47,12 @@
     <p class="location">João Pessoa, Brazil · Hybrid</p>
     <p class="role-context">Operation and maintenance of a metropolitan fiber optic network in a critical government environment (UMTI/City Hall of João Pessoa, POLAN project), connecting dozens of public units in ring topology.</p>
     <ul class="bullets">
-      <li>Operate and troubleshoot metropolitan network in ring topology, interconnecting the city's main POPs with high availability requirements.</li>
-      <li>Provisioned and managed ZTE C650 OLTs via CLI and NetNumen platform with advanced XGS-PON, GPON, and FTTX configuration.</li>
-      <li>Administered MikroTik routers (RouterOS) with OSPF dynamic routing, VLAN segmentation, and recursive route scripts for automatic failover.</li>
-      <li>Maintained continuous documentation of physical and logical infrastructure in NetBox (DCIM), facilitating troubleshooting and expansion planning.</li>
-      <li>Implemented cybersecurity best practices aligned with LGPD: access control, data protection, and incident response support.</li>
-      <li>Automated operational tasks with Bash and Python scripts.</li>
+      <li>Operate and troubleshoot **metropolitan network in ring topology**, interconnecting key POPs with strict **high availability requirements**.</li>
+      <li>Provision and manage **ZTE C650 OLTs via CLI and NetNumen**, mastering activation and control of **XGS-PON, GPON, and FTTX**.</li>
+      <li>Administer **MikroTik routers (RouterOS)** with **OSPF** dynamic routing, VLAN segmentation, and custom scripts for **automatic failover**.</li>
+      <li>Maintain continuous documentation of physical/logical infrastructure in **NetBox (DCIM)**, streamlining troubleshooting and planning.</li>
+      <li>Implement **cybersecurity best practices aligned with LGPD/GDPR**: access controls, data protection, and incident response.</li>
+      <li>Automate operational tasks with structured **Bash and Python** scripting.</li>
     </ul>
     <p class="stack-line"><strong>Technologies:</strong> MikroTik RouterOS · OSPF · VLANs · ZTE C650 OLT/ONU · NetNumen · NetBox · Linux · Bash · Python</p>
   </article>
@@ -408,11 +65,11 @@
     <p class="location">João Pessoa, Brazil · Hybrid</p>
     <p class="role-context">Responsible for the network infrastructure and cloud environment hosting the PEC System (Electronic Citizen Health Record) — critical public health system used across dozens of health units in the municipality.</p>
     <ul class="bullets">
-      <li><strong>Led the migration of physical servers to cloud environment</strong> (Windows Server), modernizing public health infrastructure and impacting thousands of citizens' healthcare access.</li>
-      <li>Managed production cloud server: availability monitoring, data integrity, backups, updates, and performance optimization.</li>
-      <li>Provided N2/N3 technical support for the PEC System: installation, configuration, advanced troubleshooting, and incident resolution with end users.</li>
-      <li>Managed database operations, functionality testing, and release validation before production deployment.</li>
-      <li>Conducted training sessions focused on information security, data protection, and LGPD compliance.</li>
+      <li><strong>Autonomous leader of physical-to-cloud migration (OCI / Windows Server)</strong> for the entire **PEC System** public health ecosystem, impacting thousands of citizens.</li>
+      <li>Administer **production cloud environment**: continuous availability monitoring, data integrity, backup routines, and **performance optimization**.</li>
+      <li>Provide N2/N3 support for the **PEC System (Electronic Health Record)**: installation, configuration, advanced database troubleshooting, and incident resolution.</li>
+      <li>Manage **SQL databases**, execute integrity testing, and perform release validation before production deployment.</li>
+      <li>Conduct corporate training sessions focused on **information security, data privacy, and LGPD compliance**.</li>
     </ul>
     <p class="stack-line"><strong>Technologies:</strong> Windows Server · Cloud Computing · Active Directory · Networking · SQL · Backup & Recovery</p>
   </article>
@@ -467,7 +124,7 @@
   <article>
     <p class="project-title">ScrapeFlow <span class="status">— Competitive Intelligence SaaS (published at <a href="https://scrapeflow.app">scrapeflow.app</a>, continuously evolving)</span></p>
     <p class="project-desc">
-      SaaS platform for digital affiliates and traffic managers: competitor creative monitoring on Meta Ads, structural landing page analysis, and Swipe File organization. Split-tier architecture on Oracle Cloud Always Free (two ARM64 VPS in private VCN). Vector embeddings via Gemini, billing with AbacatePay/Pix, reinforced authentication (bcrypt + JWT), paywall middleware, raw body webhooks, day-zero observability.
+      SaaS platform for digital affiliates and traffic managers: competitor creative monitoring on Meta Ads, structural landing page analysis, and Swipe File organization. Split-tier architecture on Oracle Cloud Always Free (two ARM64 VPS in private VCN). Vector embeddings via Gemini, billing integration with Brazilian instant payment APIs (Pix), reinforced authentication (bcrypt + JWT), paywall middleware, raw body webhooks, day-one observability.
       <br><span class="stack"><strong>Technologies:</strong> Next.js 16 · FastAPI · Python · PostgreSQL · pgvector · Redis · ARQ · Docker · Coolify · OCI · GitHub Actions · Sentry · PostHog</span>
     </p>
   </article>
@@ -525,7 +182,7 @@
   </div>
 
   <div class="edu-entry">
-    <p class="edu-title">Bachelor's Degree in Systems Analysis & Development</p>
+    <p class="edu-title">Associate's Degree in Systems Analysis & Development</p>
     <p class="edu-meta">Universidade Estácio de Sá · July 2022</p>
   </div>
 </section>
@@ -556,7 +213,7 @@
       <dd>Sentry · PostHog · GitHub Actions CI/CD</dd>
 
       <dt>Payments</dt>
-      <dd>Stripe · AbacatePay · Asaas</dd>
+      <dd>Stripe · Pix API · Local Gateways</dd>
     </dl>
   </div>
 </section>

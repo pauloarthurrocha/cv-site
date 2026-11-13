@@ -4,358 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Paulo Arthur Rocha — Currículo</title>
+<meta name="description" content="Currículo de Paulo Arthur Rocha — Engenheiro Cloud · Plataforma · DevOps · Construtor AI-First. Aberto a relocalização para Portugal.">
+<meta property="og:title" content="Paulo Arthur Rocha — Currículo (PT-PT)">
+<meta property="og:description" content="Cloud · Platform · DevOps Engineer · AI-First Builder">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pauloarthurrocha.github.io/cv-site/pt-pt/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --ink: #0F172A;
-    --ink-soft: #334155;
-    --ink-mute: #64748B;
-    --accent: #059669;
-    --rule: #E2E8F0;
-    --bg: #FFFFFF;
-  }
-
-  * { box-sizing: border-box; }
-
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: #F1F5F9;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    color: var(--ink);
-    font-size: 10.5pt;
-    line-height: 1.45;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .page {
-    max-width: 800px;
-    margin: 24px auto;
-    padding: 56px 64px;
-    background: var(--bg);
-    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
-  }
-
-  header.cv-header {
-    border-bottom: 2px solid var(--ink);
-    padding-bottom: 14px;
-    margin-bottom: 22px;
-  }
-
-  h1 {
-    font-size: 26pt;
-    font-weight: 700;
-    letter-spacing: -0.015em;
-    margin: 0 0 4px 0;
-    color: var(--ink);
-  }
-
-  .target-role {
-    font-size: 11pt;
-    font-weight: 600;
-    color: var(--accent);
-    margin: 0 0 10px 0;
-    letter-spacing: 0.005em;
-  }
-
-  .contact {
-    font-size: 9.5pt;
-    color: var(--ink-soft);
-    margin: 0;
-    line-height: 1.6;
-  }
-
-  .contact a {
-    color: var(--ink-soft);
-    text-decoration: none;
-    border-bottom: 1px dotted var(--ink-mute);
-  }
-
-  .contact .sep {
-    color: var(--ink-mute);
-    margin: 0 6px;
-  }
-
-  section {
-    margin-top: 22px;
-  }
-
-  h2 {
-    font-size: 11pt;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ink);
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 4px;
-    margin: 0 0 12px 0;
-  }
-
-  .summary {
-    font-size: 10.5pt;
-    color: var(--ink-soft);
-    margin: 0;
-    line-height: 1.55;
-  }
-
-  .summary strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  article {
-    margin-bottom: 16px;
-    page-break-inside: avoid;
-  }
-
-  article:last-child {
-    margin-bottom: 0;
-  }
-
-  .role-line {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    margin-bottom: 2px;
-  }
-
-  .role-title {
-    font-size: 11pt;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .role-title .company {
-    font-weight: 500;
-    color: var(--ink-soft);
-  }
-
-  .role-meta {
-    font-size: 9pt;
-    color: var(--ink-mute);
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .location {
-    font-size: 9pt;
-    color: var(--ink-mute);
-    margin: 0 0 6px 0;
-    font-style: italic;
-  }
-
-  .role-context {
-    font-size: 10pt;
-    color: var(--ink-soft);
-    margin: 4px 0 6px 0;
-    line-height: 1.5;
-  }
-
-  ul.bullets {
-    margin: 4px 0 6px 0;
-    padding-left: 18px;
-    list-style: none;
-  }
-
-  ul.bullets li {
-    position: relative;
-    padding-left: 4px;
-    margin-bottom: 3px;
-    font-size: 10pt;
-    color: var(--ink-soft);
-    line-height: 1.5;
-  }
-
-  ul.bullets li::before {
-    content: "▸";
-    position: absolute;
-    left: -14px;
-    color: var(--accent);
-    font-size: 10pt;
-  }
-
-  ul.bullets li strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  .stack-line {
-    font-size: 9pt;
-    color: var(--ink-mute);
-    margin: 4px 0 0 0;
-    line-height: 1.5;
-  }
-
-  .stack-line strong {
-    color: var(--ink-soft);
-    font-weight: 600;
-  }
-
-  .project-title {
-    font-size: 10.5pt;
-    font-weight: 600;
-    color: var(--ink);
-    margin: 0 0 2px 0;
-  }
-
-  .project-title .status {
-    font-weight: 400;
-    color: var(--ink-mute);
-    font-size: 9pt;
-    font-style: italic;
-  }
-
-  .project-desc {
-    font-size: 10pt;
-    color: var(--ink-soft);
-    margin: 0;
-    line-height: 1.5;
-  }
-
-  .project-desc .stack {
-    color: var(--ink-mute);
-    font-size: 9pt;
-  }
-
-  .workflow-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .workflow-list li {
-    font-size: 10pt;
-    color: var(--ink-soft);
-    margin-bottom: 5px;
-    line-height: 1.5;
-    padding-left: 14px;
-    position: relative;
-  }
-
-  .workflow-list li::before {
-    content: "→";
-    position: absolute;
-    left: 0;
-    color: var(--accent);
-    font-weight: 600;
-  }
-
-  .workflow-list li strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  .edu-entry {
-    margin-bottom: 12px;
-  }
-
-  .edu-entry:last-child {
-    margin-bottom: 0;
-  }
-
-  .edu-title {
-    font-size: 10.5pt;
-    font-weight: 600;
-    color: var(--ink);
-    margin: 0 0 1px 0;
-  }
-
-  .edu-meta {
-    font-size: 9.5pt;
-    color: var(--ink-mute);
-    margin: 0 0 3px 0;
-  }
-
-  .edu-courses {
-    font-size: 9.5pt;
-    color: var(--ink-soft);
-    margin: 0;
-    line-height: 1.5;
-  }
-
-  .edu-courses strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  .stack-grid dl {
-    margin: 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: 180px 1fr;
-    gap: 4px 16px;
-    font-size: 9.5pt;
-    line-height: 1.5;
-  }
-
-  .stack-grid dt {
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .stack-grid dd {
-    margin: 0;
-    color: var(--ink-soft);
-  }
-
-  .lang-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    font-size: 10pt;
-    color: var(--ink-soft);
-  }
-
-  .lang-list li {
-    margin-bottom: 3px;
-  }
-
-  .lang-list strong {
-    color: var(--ink);
-    font-weight: 600;
-    display: inline-block;
-    min-width: 110px;
-  }
-
-  @media print {
-    html, body {
-      background: white;
-      font-size: 9.5pt;
-    }
-
-    .page {
-      max-width: 100%;
-      margin: 0;
-      padding: 0;
-      box-shadow: none;
-    }
-
-    @page {
-      size: A4;
-      margin: 14mm 16mm;
-    }
-
-    h1 { font-size: 22pt; }
-    h2 { font-size: 10pt; }
-
-    article, .edu-entry {
-      page-break-inside: avoid;
-    }
-
-    section {
-      page-break-inside: auto;
-    }
-
-    a {
-      color: var(--ink) !important;
-      text-decoration: none !important;
-      border-bottom: none !important;
-    }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 <div class="page">
@@ -364,7 +21,7 @@
   <h1>Paulo Arthur Rocha</h1>
   <p class="target-role">Engenheiro Cloud · Plataforma · DevOps · Construtor AI-First</p>
   <p class="contact">
-    João Pessoa, Brasil · Aberto a relocação para Portugal · Aberto a trabalho remoto<span class="sep">·</span>
+    João Pessoa, Brasil · Aberto a relocalização para Portugal · Aberto a trabalho remoto<span class="sep">·</span>
     +55 (83) 99661-0892<span class="sep">·</span>
     <a href="mailto:paulo.arthur.rocha@gmail.com">paulo.arthur.rocha@gmail.com</a><span class="sep">·</span>
     <a href="https://linkedin.com/in/pauloarthurrocha">linkedin.com/in/pauloarthurrocha</a><span class="sep">·</span>
@@ -390,12 +47,12 @@
     <p class="location">João Pessoa, Brasil · Híbrido</p>
     <p class="role-context">Operação e manutenção de rede metropolitana de fibra óptica em ambiente governamental crítico (UMTI/Câmara Municipal de João Pessoa, projeto POLAN), conectando dezenas de unidades públicas em topologia anel.</p>
     <ul class="bullets">
-      <li>Operação e troubleshooting de rede metropolitana em topologia anel, interligando os principais POPs do município com exigência de alta disponibilidade.</li>
-      <li>Provisionamento e gestão de OLTs ZTE C650 via CLI e plataforma NetNumen, com configuração avançada de XGS-PON, GPON e FTTX.</li>
-      <li>Administração de routers MikroTik (RouterOS) com routing dinâmico OSPF, segmentação por VLANs e scripts de rotas recursivas para failover automático.</li>
-      <li>Mapeamento e documentação contínua da infraestrutura física e lógica em NetBox (DCIM), facilitando troubleshooting e planejamento de expansão.</li>
-      <li>Aplicação de boas práticas de cibersegurança alinhadas ao RGPD: controlo de acessos, proteção de dados e suporte a processos de resposta a incidentes.</li>
-      <li>Automação de tarefas operacionais com scripts em Bash e Python.</li>
+      <li>Operação e troubleshooting de <strong>rede metropolitana em topologia anel</strong>, interligando os principais POPs com <strong>exigência de alta disponibilidade (high availability)</strong>.</li>
+      <li>Provisionamento e gestão de <strong>OLTs ZTE C650 via CLI e NetNumen</strong>, dominando a ativação e controlo de <strong>XGS-PON, GPON e FTTX</strong>.</li>
+      <li>Administração de routers <strong>MikroTik (RouterOS)</strong> configurando routing dinâmico <strong>OSPF</strong>, segmentação por VLANs e scripts de <strong>failover automático</strong>.</li>
+      <li>Mapeamento e documentação contínua da infraestrutura em <strong>NetBox (DCIM)</strong>, facilitando troubleshooting e planeamento de expansão.</li>
+      <li>Aplicação de boas práticas de <strong>cibersegurança alinhadas ao RGPD</strong>: controlo de acessos, proteção de dados e resposta a incidentes.</li>
+      <li>Automação de tarefas operacionais com scripts em <strong>Bash e Python</strong>.</li>
     </ul>
     <p class="stack-line"><strong>Tecnologias:</strong> MikroTik RouterOS · OSPF · VLANs · OLT/ONU ZTE C650 · NetNumen · NetBox · Linux · Bash · Python · RGPD</p>
   </article>
@@ -408,11 +65,11 @@
     <p class="location">João Pessoa, Brasil · Híbrido</p>
     <p class="role-context">Responsável pela infraestrutura de rede e ambiente em nuvem que aloja o Sistema PEC (Prontuário Eletrônico do Cidadão) — sistema de saúde pública crítico utilizado em dezenas de unidades de saúde do município.</p>
     <ul class="bullets">
-      <li><strong>Liderou a migração de servidores físicos para ambiente em nuvem</strong> (Windows Server), modernizando a infraestrutura de saúde pública e impactando o atendimento de milhares de cidadãos.</li>
-      <li>Administração do servidor cloud em produção: monitorização de disponibilidade, integridade de dados, backups, atualizações e otimização de desempenho.</li>
-      <li>Suporte técnico N2/N3 ao Sistema PEC: instalação, configuração, troubleshooting avançado e resolução de incidentes junto a utilizadores finais.</li>
-      <li>Gestão de base de dados, testes de funcionamento e validação de releases antes da promoção para produção.</li>
-      <li>Condução de formações com foco em segurança da informação, RGPD e proteção de dados.</li>
+      <li><strong>Liderou com autonomia a migração de servidores físicos para nuvem (OCI / Windows Server)</strong>, modernizando o ecossistema do <strong>Sistema PEC</strong> (saúde pública) e impactando milhares de cidadãos.</li>
+      <li>Administração do <strong>servidor cloud em produção</strong>: monitorização contínua de disponibilidade, integridade, rotinas de backups e <strong>otimização de desempenho</strong>.</li>
+      <li>Suporte técnico N2/N3 ao <strong>Sistema PEC (Processo Clínico)</strong>: instalação, tuning, troubleshooting avançado de base de dados e resolução de incidentes complexos.</li>
+      <li>Gestão de <strong>base de dados SQL</strong>, testes de integridade e validação de releases antes da promoção para produção.</li>
+      <li>Condução de formações corporativas com foco em <strong>segurança da informação, proteção de dados e conformidade com o RGPD</strong>.</li>
     </ul>
     <p class="stack-line"><strong>Tecnologias:</strong> Windows Server · Cloud Computing · Active Directory · Networking · SQL · Backup e Recuperação · RGPD</p>
   </article>
@@ -467,7 +124,7 @@
   <article>
     <p class="project-title">ScrapeFlow <span class="status">— SaaS de Inteligência Competitiva (publicado em <a href="https://scrapeflow.app">scrapeflow.app</a>, em evolução contínua)</span></p>
     <p class="project-desc">
-      Plataforma SaaS para afiliados digitais e gestores de tráfego: monitorização de criativos concorrentes em Meta Ads, análise estrutural de landing pages e organização de inspirações em "Swipe File". Arquitetura split-tier em Oracle Cloud Always Free (dois VPS ARM64 em VCN privada). Embeddings vetoriais via Gemini, billing com AbacatePay/Pix, autenticação reforçada (bcrypt + JWT validado), middleware de paywall, webhooks com raw body, observabilidade desde o dia zero.
+      Plataforma SaaS para afiliados digitais e gestores de tráfego: monitorização de criativos concorrentes em Meta Ads, análise estrutural de landing pages e organização de inspirações em "Swipe File". Arquitetura split-tier em Oracle Cloud Always Free (dois VPS ARM64 em VCN privada). Embeddings vetoriais via Gemini, faturação (billing) com pagamentos instantâneos (Pix), autenticação reforçada (bcrypt + JWT validado), middleware de paywall, webhooks com raw body, observabilidade desde o dia zero.
       <br><span class="stack"><strong>Tecnologias:</strong> Next.js 16 · FastAPI · Python · PostgreSQL · pgvector · Redis · ARQ · Docker · Coolify · OCI · GitHub Actions · Sentry · PostHog</span>
     </p>
   </article>
@@ -520,7 +177,7 @@
   <h2>Formação Académica</h2>
 
   <div class="edu-entry">
-    <p class="edu-title">Pós-Graduação Lato Sensu — Arquitetura e Gestão de Infraestrutura de TI</p>
+    <p class="edu-title">Pós-Graduação em Arquitetura e Gestão de Infraestrutura de TI</p>
     <p class="edu-meta">Universidade Pitágoras Unopar Anhanguera · Setembro/2025 · 360 horas · Área: Computação e Tecnologias da Informação e Comunicação (TIC)</p>
     <p class="edu-courses">
       <strong>Disciplinas-chave:</strong> Arquiteturas e Infraestruturas em Nuvem · Automação e Provisionamento de Serviços em Nuvem · Virtualização e Gestão de Datacenter · Gerenciamento e Projetos de Redes · Governança de TI · Tecnologias e Soluções em TI · Gestão Estratégica da Informação
@@ -528,7 +185,7 @@
   </div>
 
   <div class="edu-entry">
-    <p class="edu-title">Tecnólogo em Análise e Desenvolvimento de Sistemas</p>
+    <p class="edu-title">Curso Superior Profissional em Análise e Desenvolvimento de Sistemas</p>
     <p class="edu-meta">Universidade Estácio de Sá · Julho/2022</p>
   </div>
 </section>
@@ -559,7 +216,7 @@
       <dd>Sentry · PostHog · GitHub Actions CI/CD</dd>
 
       <dt>Pagamentos</dt>
-      <dd>Stripe · AbacatePay (Pix Automático) · Asaas</dd>
+      <dd>Stripe · APIs de Pagamento (Pix/Asaas)</dd>
     </dl>
   </div>
 </section>

@@ -1,0 +1,422 @@
+/* Shared CV styles — Paulo Arthur Rocha — PT-BR / PT-PT / EN-US */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+  --ink: #0F172A;
+  --ink-soft: #334155;
+  --ink-mute: #64748B;
+  --accent: #059669;
+  --rule: #E2E8F0;
+  --bg: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #F1F5F9;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--ink);
+  font-size: 10.5pt;
+  line-height: 1.5; /* Ritmo vertical arejado e de luxo (breathing room) */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typographic Tension: Plus Jakarta Sans for Display/Headings */
+h1, h2, .target-role, .role-title, .project-title, .edu-title {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.page {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 56px 64px;
+  background: var(--bg);
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* Header */
+
+header.cv-header {
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 16px; /* Grid de 8 pontos */
+  margin-bottom: 24px;  /* Grid de 8 pontos */
+}
+
+h1 {
+  font-size: 26pt;
+  font-weight: 800; /* Extra bold for elegant branding */
+  letter-spacing: -0.025em; /* Tighter letter spacing for display */
+  margin: 0 0 4px 0;
+  color: var(--ink);
+}
+
+.target-role {
+  font-size: 11pt;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0 0 10px 0;
+  letter-spacing: 0.005em;
+}
+
+.contact {
+  font-size: 9.5pt;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.contact a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--ink-mute);
+  transition: all 0.18s cubic-bezier(0.32, 0.72, 0, 1);
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.contact a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  background-color: rgba(5, 150, 105, 0.06);
+}
+
+.contact .sep {
+  color: var(--ink-mute);
+  margin: 0 6px;
+}
+
+/* Sections */
+
+section {
+  margin-top: 24px; /* Grid de 8 pontos */
+}
+
+h2 {
+  font-size: 11pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 8px; /* Grid de 8 pontos */
+  margin: 0 0 16px 0; /* Grid de 8 pontos */
+}
+
+/* Summary */
+
+.summary {
+  font-size: 10.5pt;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.summary strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Experience / Projects */
+
+article {
+  margin-bottom: 16px;
+  page-break-inside: avoid;
+}
+
+article:last-child {
+  margin-bottom: 0;
+}
+
+.role-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 2px;
+}
+
+.role-title {
+  font-size: 11pt;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+h3.role-title {
+  margin: 0;
+}
+
+.role-title .company {
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.role-meta {
+  font-size: 9pt;
+  color: var(--ink-mute);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.location {
+  font-size: 9pt;
+  color: var(--ink-mute);
+  margin: 0 0 6px 0;
+  font-style: italic;
+}
+
+.role-context {
+  font-size: 10pt;
+  color: var(--ink-soft);
+  margin: 4px 0 6px 0;
+  line-height: 1.5;
+}
+
+ul.bullets {
+  margin: 4px 0 6px 0;
+  padding-left: 18px;
+  list-style: none;
+}
+
+ul.bullets li {
+  position: relative;
+  padding-left: 4px;
+  margin-bottom: 3px;
+  font-size: 10pt;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+ul.bullets li::before {
+  content: "\25B8";
+  position: absolute;
+  left: -14px;
+  color: var(--accent);
+  font-size: 10pt;
+}
+
+ul.bullets li strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.stack-line {
+  font-size: 9pt;
+  color: var(--ink-mute);
+  margin: 4px 0 0 0;
+  line-height: 1.5;
+}
+
+.stack-line strong {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+/* Projects */
+
+.project-title {
+  font-size: 10.5pt;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 2px 0;
+}
+
+.project-title .status {
+  font-weight: 400;
+  color: var(--ink-mute);
+  font-size: 9pt;
+  font-style: italic;
+}
+
+.cv-pt-br .project-title a {
+  color: inherit;
+}
+
+.project-desc {
+  font-size: 10pt;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.project-desc .stack {
+  color: var(--ink-mute);
+  font-size: 9pt;
+}
+
+/* Workflow */
+
+.workflow-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workflow-list li {
+  font-size: 10pt;
+  color: var(--ink-soft);
+  margin-bottom: 5px;
+  line-height: 1.5;
+  padding-left: 14px;
+  position: relative;
+}
+
+.workflow-list li::before {
+  content: "\2192";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.workflow-list li strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Education */
+
+.edu-entry {
+  margin-bottom: 12px;
+}
+
+.edu-entry:last-child {
+  margin-bottom: 0;
+}
+
+.edu-title {
+  font-size: 10.5pt;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 1px 0;
+}
+
+.edu-meta {
+  font-size: 9.5pt;
+  color: var(--ink-mute);
+  margin: 0 0 3px 0;
+}
+
+.edu-courses {
+  font-size: 9.5pt;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.edu-courses strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Technologies */
+
+.stack-grid dl {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 4px 16px;
+  font-size: 9.5pt;
+  line-height: 1.5;
+}
+
+.stack-grid dt {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.stack-grid dd {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+/* Languages */
+
+.lang-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 10pt;
+  color: var(--ink-soft);
+}
+
+.lang-list li {
+  margin-bottom: 4px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.lang-list strong {
+  color: var(--ink);
+  font-weight: 600;
+  display: inline-block;
+  min-width: 110px;
+  flex-shrink: 0;
+}
+
+/* Print / PDF */
+
+@media print {
+  html, body {
+    background: white;
+    font-size: 9.5pt;
+  }
+
+  .page {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  @page {
+    size: A4;
+    margin: 14mm 16mm;
+  }
+
+  h1 { font-size: 22pt; }
+  h2 { font-size: 10pt; }
+
+  .cv-pt-br header.cv-header {
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+  }
+
+  .cv-pt-br section {
+    margin-top: 16px;
+  }
+
+  .cv-pt-br h2 {
+    break-after: avoid;
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+  }
+
+  .cv-pt-br article {
+    margin-bottom: 10px;
+  }
+
+  .cv-pt-br .summary,
+  .cv-pt-br .role-context,
+  .cv-pt-br .project-desc,
+  .cv-pt-br ul.bullets li {
+    line-height: 1.4;
+  }
+
+  article, .edu-entry {
+    page-break-inside: avoid;
+  }
+
+  section {
+    page-break-inside: auto;
+  }
+
+  a {
+    color: var(--ink) !important;
+    text-decoration: none !important;
+    border-bottom: none !important;
+  }
+}
