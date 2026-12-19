@@ -1,4 +1,4 @@
-/* Shared CV styles — Paulo Arthur Rocha — PT-BR / PT-PT / EN-US */
+/* Shared CV styles — Paulo Arthur Rocha — PT-BR / PT-PT / EN-US / ES */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
 
@@ -357,9 +357,107 @@ ul.bullets li strong {
   flex-shrink: 0;
 }
 
+/* ATS linear flow & compact layout overrides (.cv-es Spanish CV, .cv-ats base CVs) */
+.cv-es ul.bullets, .cv-ats ul.bullets {
+  list-style: disc;
+  padding-left: 16px;
+}
+
+.cv-es ul.bullets li, .cv-ats ul.bullets li {
+  position: static;
+  padding-left: 2px;
+}
+
+.cv-es ul.bullets li::before, .cv-ats ul.bullets li::before {
+  content: none;
+}
+
+.cv-es ul.bullets li::marker, .cv-ats ul.bullets li::marker {
+  color: var(--accent);
+}
+
+.cv-es .workflow-list, .cv-ats .workflow-list {
+  list-style: disc;
+  padding-left: 16px;
+}
+
+.cv-es .workflow-list li, .cv-ats .workflow-list li {
+  position: static;
+  padding-left: 2px;
+}
+
+.cv-es .workflow-list li::before, .cv-ats .workflow-list li::before {
+  content: none;
+}
+
+.cv-es .workflow-list li::marker, .cv-ats .workflow-list li::marker {
+  color: var(--accent);
+}
+
+.cv-es .stack-list, .cv-ats .stack-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 9.5pt;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.cv-es .stack-list li, .cv-ats .stack-list li {
+  margin-bottom: 4px;
+}
+
+.cv-es .stack-list strong, .cv-ats .stack-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.cv-es .compact-role, .cv-ats .compact-role {
+  margin-bottom: 6px;
+}
+
+.cv-es .compact-role .role-desc, .cv-ats .compact-role .role-desc {
+  font-size: 9.5pt;
+  color: var(--ink-soft);
+  margin: 2px 0 0 0;
+  line-height: 1.4;
+}
+
+/* Language navigation */
+.lang-nav {
+  font-size: 9pt;
+  color: var(--ink-mute);
+  text-align: right;
+  margin-bottom: 16px;
+}
+.lang-nav a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.lang-nav a:hover { color: var(--accent); }
+.lang-nav a.current {
+  color: var(--accent);
+  font-weight: 700;
+}
+.lang-nav .sep { margin: 0 6px; }
+
+/* Stack line under roles/projects */
+.stack {
+  font-size: 9pt;
+  color: var(--ink-mute);
+  margin: 4px 0 0 0;
+  line-height: 1.5;
+}
+.stack strong {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
 /* Print / PDF */
 
 @media print {
+  .lang-nav { display: none; }
+
   html, body {
     background: white;
     font-size: 9.5pt;
@@ -404,6 +502,94 @@ ul.bullets li strong {
   .cv-pt-br .project-desc,
   .cv-pt-br ul.bullets li {
     line-height: 1.4;
+  }
+
+  .cv-es header.cv-header {
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+  }
+
+  .cv-es section {
+    margin-top: 10px;
+  }
+
+  .cv-es h2 {
+    break-after: avoid;
+    margin-bottom: 6px;
+    padding-bottom: 4px;
+  }
+
+  .cv-es article {
+    margin-bottom: 8px;
+  }
+
+  .cv-es .role-title,
+  .cv-es .project-title {
+    font-size: 10pt;
+  }
+
+  .cv-es .summary,
+  .cv-es .role-context,
+  .cv-es .project-desc,
+  .cv-es ul.bullets li,
+  .cv-es .workflow-list li,
+  .cv-es .lang-list {
+    font-size: 9.2pt;
+    line-height: 1.36;
+  }
+
+  .cv-es ul.bullets li {
+    margin-bottom: 2px;
+  }
+
+  .cv-es .stack-line,
+  .cv-es .project-desc .stack {
+    font-size: 8.6pt;
+    line-height: 1.35;
+  }
+
+  .cv-es .workflow-list li {
+    margin-bottom: 2px;
+  }
+
+  .cv-es .edu-entry {
+    margin-bottom: 6px;
+  }
+
+  .cv-es .edu-title {
+    font-size: 9.8pt;
+  }
+
+  .cv-es .edu-meta,
+  .cv-es .edu-courses {
+    font-size: 9pt;
+    line-height: 1.35;
+  }
+
+  .cv-es .stack-grid dl {
+    gap: 2px 16px;
+  }
+
+  .cv-es .lang-list li {
+    margin-bottom: 2px;
+  }
+
+  .cv-es .stack-list {
+    font-size: 9pt;
+    line-height: 1.35;
+  }
+
+  .cv-es .stack-list li {
+    margin-bottom: 2px;
+  }
+
+  .cv-es .compact-role {
+    margin-bottom: 4px;
+  }
+
+  .cv-es .compact-role .role-desc {
+    font-size: 8.8pt;
+    line-height: 1.32;
   }
 
   article, .edu-entry {
