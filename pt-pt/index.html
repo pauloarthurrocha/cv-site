@@ -6,7 +6,7 @@
 <title>Paulo Arthur Rocha — Currículo</title>
 <meta name="description" content="Currículo de Paulo Arthur Rocha — Engenheiro Cloud · Plataforma · DevOps · Construtor AI-First. Aberto a relocalização para Portugal.">
 <meta property="og:title" content="Paulo Arthur Rocha — Currículo (PT-PT)">
-<meta property="og:description" content="Cloud · Platform · DevOps Engineer · AI-First Builder">
+<meta property="og:description" content="Engenheiro Cloud · Plataforma · DevOps · Construtor AI-First">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pauloarthurrocha.github.io/cv-site/pt-pt/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,25 +14,33 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
-<body>
+<body class="cv-ats">
 <div class="page">
+
+<nav class="lang-nav" aria-label="Idioma / Language / Idioma">
+  <a href="../">Início</a><span class="sep">·</span>
+  <a href="../pt-br/">PT-BR</a><span class="sep">·</span>
+  <a href="../pt-pt/" aria-current="page" class="current">PT-PT</a><span class="sep">·</span>
+  <a href="../en/">EN</a><span class="sep">·</span>
+  <a href="../es/">ES</a>
+</nav>
 
 <header class="cv-header">
   <h1>Paulo Arthur Rocha</h1>
   <p class="target-role">Engenheiro Cloud · Plataforma · DevOps · Construtor AI-First</p>
   <p class="contact">
-    João Pessoa, Brasil · Aberto a relocalização para Portugal · Aberto a trabalho remoto<span class="sep">·</span>
-    +55 (83) 99661-0892<span class="sep">·</span>
+    João Pessoa, Brasil · Aberto a relocalização para Portugal · Remoto preferencial · Híbrido aceite<span class="sep">·</span>
     <a href="mailto:paulo.arthur.rocha@gmail.com">paulo.arthur.rocha@gmail.com</a><span class="sep">·</span>
     <a href="https://linkedin.com/in/pauloarthurrocha">linkedin.com/in/pauloarthurrocha</a><span class="sep">·</span>
     <a href="https://github.com/pauloarthurrocha">github.com/pauloarthurrocha</a>
   </p>
 </header>
 
+<main>
 <section id="resumo">
   <h2>Resumo Profissional</h2>
   <p class="summary">
-    Profissional de TI com mais de 7 anos de carreira e Pós-Graduação em <strong>Arquitetura e Gestão de Infraestrutura de TI</strong> (com foco em Cloud Architecture, Cloud Automation, Virtualização e Datacenter). Atuação em ambiente governamental crítico — operação de rede metropolitana de fibra óptica e liderança na migração físico→cloud do Sistema PEC (saúde pública). Construo paralelamente em <strong>Full-Stack e AI Engineering</strong> com fluxo de trabalho multi-LLM real (AionUI, OpenCode, NotebookLM Context Kit). Autor do <strong>OneManAgency</strong> — framework open-source de orquestração de agentes de IA publicado no npm. Aberto a posições remotas/híbridas como Engenheiro Cloud, Engenheiro de Plataforma, Engenheiro DevOps, Engenheiro de IA ou Desenvolvedor Backend (Python).
+    Profissional de TI com mais de 7 anos de experiência, Pós-Graduação em <strong>Arquitetura e Gestão de Infraestrutura de TI</strong> e <strong>MBA em AI Engineering, Data Platform &amp; LLMOps em curso</strong> (UNIESP). Em PD&amp;I na UMTI/Câmara Municipal de João Pessoa, projeto e implemento assistentes de IA com RAG e agentes, automatizações em Python/APIs e plataformas internas de operação de rede. Antes, liderei a migração do Sistema PEC (saúde pública) para a Oracle Cloud. Aberto a posições remotas ou híbridas de Cloud, Plataforma/DevOps, AI/LLM Engineer e Backend Python.
   </p>
 </section>
 
@@ -41,79 +49,62 @@
 
   <article>
     <div class="role-line">
-      <div class="role-title">Analista de Redes e Infraestrutura <span class="company">— INOVATEC-JP</span></div>
+      <h3 class="role-title">Analista de Segurança de TIC e Inovação (PD&amp;I) <span class="company">— INOVATEC-JP</span></h3>
       <div class="role-meta">Fev 2025 — Presente</div>
     </div>
-    <p class="location">João Pessoa, Brasil · Híbrido</p>
-    <p class="role-context">Operação e manutenção de rede metropolitana de fibra óptica em ambiente governamental crítico (UMTI/Câmara Municipal de João Pessoa, projeto POLAN), conectando dezenas de unidades públicas em topologia anel.</p>
+    <p class="location">João Pessoa, Brasil · Híbrido · Alocado na UMTI/Câmara Municipal de João Pessoa</p>
     <ul class="bullets">
-      <li>Operação e troubleshooting de <strong>rede metropolitana em topologia anel</strong>, interligando os principais POPs com <strong>exigência de alta disponibilidade (high availability)</strong>.</li>
-      <li>Provisionamento e gestão de <strong>OLTs ZTE C650 via CLI e NetNumen</strong>, dominando a ativação e controlo de <strong>XGS-PON, GPON e FTTX</strong>.</li>
-      <li>Administração de routers <strong>MikroTik (RouterOS)</strong> configurando routing dinâmico <strong>OSPF</strong>, segmentação por VLANs e scripts de <strong>failover automático</strong>.</li>
-      <li>Mapeamento e documentação contínua da infraestrutura em <strong>NetBox (DCIM)</strong>, facilitando troubleshooting e planeamento de expansão.</li>
-      <li>Aplicação de boas práticas de <strong>cibersegurança alinhadas ao RGPD</strong>: controlo de acessos, proteção de dados e resposta a incidentes.</li>
-      <li>Automação de tarefas operacionais com scripts em <strong>Bash e Python</strong>.</li>
+      <li>Projetei e desenvolvi o <strong>ChatBot de Turismo SETUR-JP</strong>, assistente virtual com RAG em <strong>Python/FastAPI</strong> e <strong>PostgreSQL (pg_trgm + pgvector)</strong> sobre 1.990 registos de 18 fontes públicas, com respostas em PT/EN/ES, grounding por ferramentas tipadas, mascaramento de dados pessoais conforme a LGPD (equivalente brasileiro ao RGPD), validação red team <strong>OWASP LLM (13/13)</strong> e 157 testes automatizados.</li>
+      <li>Arquitetei e estou a evoluir a <strong>plataforma web e CLI POLAN</strong> (<strong>FastAPI, React, RBAC e auditoria</strong>) utilizada pela equipa de operações para gerir 18 OLTs ZTE e 593 edifícios públicos, integrando APIs Zabbix, SNMP e MikroTik REST, com 1.201 testes Python e 310 testes de frontend.</li>
+      <li>Automatizei a consolidação e auditoria mensal de entregas técnicas integrando <strong>ClickUp (API/MCP)</strong> e geração programática de relatórios em Python.</li>
+      <li>Opero a rede metropolitana de fibra ótica (MikroTik RouterOS/OSPF, OLTs ZTE GPON/XGS-PON, NetBox) com controlo de acessos e boas práticas de segurança da informação.</li>
     </ul>
-    <p class="stack-line"><strong>Tecnologias:</strong> MikroTik RouterOS · OSPF · VLANs · OLT/ONU ZTE C650 · NetNumen · NetBox · Linux · Bash · Python · RGPD</p>
+    <p class="stack"><strong>Tecnologias:</strong> Python · FastAPI · PostgreSQL (pgvector/pg_trgm) · React · APIs REST · MCP · Docker · Zabbix · MikroTik RouterOS · OSPF · NetBox · Linux · LGPD/RGPD</p>
   </article>
 
   <article>
     <div class="role-line">
-      <div class="role-title">Analista de Operações de Cloud e Redes <span class="company">— Foco Comércio e Serviços</span></div>
+      <h3 class="role-title">Analista de Operações de Cloud e Redes <span class="company">— Foco Comércio e Serviços</span></h3>
       <div class="role-meta">Jul 2021 — Mar 2025</div>
     </div>
     <p class="location">João Pessoa, Brasil · Híbrido</p>
-    <p class="role-context">Responsável pela infraestrutura de rede e ambiente em nuvem que aloja o Sistema PEC (Prontuário Eletrônico do Cidadão) — sistema de saúde pública crítico utilizado em dezenas de unidades de saúde do município.</p>
     <ul class="bullets">
-      <li><strong>Liderou com autonomia a migração de servidores físicos para nuvem (OCI / Windows Server)</strong>, modernizando o ecossistema do <strong>Sistema PEC</strong> (saúde pública) e impactando milhares de cidadãos.</li>
-      <li>Administração do <strong>servidor cloud em produção</strong>: monitorização contínua de disponibilidade, integridade, rotinas de backups e <strong>otimização de desempenho</strong>.</li>
-      <li>Suporte técnico N2/N3 ao <strong>Sistema PEC (Processo Clínico)</strong>: instalação, tuning, troubleshooting avançado de base de dados e resolução de incidentes complexos.</li>
-      <li>Gestão de <strong>base de dados SQL</strong>, testes de integridade e validação de releases antes da promoção para produção.</li>
-      <li>Condução de formações corporativas com foco em <strong>segurança da informação, proteção de dados e conformidade com o RGPD</strong>.</li>
+      <li>Liderei a migração do <strong>Sistema PEC</strong> (Processo Clínico do Cidadão, saúde pública municipal) de servidores físicos para a <strong>Oracle Cloud Infrastructure (OCI)</strong>.</li>
+      <li>Administrei o ambiente em produção (Windows Server, base de dados SQL, cópias de segurança e suporte N2/N3), validando atualizações antes da implementação.</li>
+      <li>Conduzi formações sobre segurança da informação, proteção de dados e conformidade com a LGPD/RGPD para equipas técnicas e não técnicas.</li>
     </ul>
-    <p class="stack-line"><strong>Tecnologias:</strong> Windows Server · Cloud Computing · Active Directory · Networking · SQL · Backup e Recuperação · RGPD</p>
   </article>
 
   <article>
     <div class="role-line">
-      <div class="role-title">Desenvolvedor Backend (Trainee) <span class="company">— Flag Lab — Fábrica de Inovação</span></div>
+      <h3 class="role-title">Desenvolvedor Backend (Trainee) <span class="company">— Flag Lab — Fábrica de Inovação</span></h3>
       <div class="role-meta">Nov 2020 — Fev 2021</div>
     </div>
     <p class="location">João Pessoa, Brasil · Remoto</p>
-    <p class="role-context">Programa de trainee em desenvolvimento backend para sistemas corporativos sob demanda, com participação no ciclo completo de desenvolvimento — do levantamento de requisitos à entrega.</p>
     <ul class="bullets">
-      <li>Desenvolvimento de APIs REST em Java + Spring Boot para ambientes corporativos.</li>
-      <li>Atuação complementar em NestJS (Node.js / TypeScript) para microsserviços e integrações.</li>
-      <li>Participação em todo o ciclo: análise de requisitos, modelagem, implementação, testes e deploy.</li>
+      <li>Desenvolvi APIs REST em Java/Spring Boot e microsserviços e integrações em NestJS, TypeScript e PostgreSQL, participando em requisitos, testes e implementação.</li>
     </ul>
-    <p class="stack-line"><strong>Tecnologias:</strong> Java · Spring Boot · NestJS · Node.js · TypeScript · REST APIs · Git · PostgreSQL</p>
   </article>
 
   <article>
     <div class="role-line">
-      <div class="role-title">Especialista em Suporte Técnico (E-commerce) <span class="company">— Lioncore Negócios Digitais (CartX)</span></div>
+      <h3 class="role-title">Especialista em Suporte Técnico (E-commerce) <span class="company">— Lioncore Negócios Digitais (CartX)</span></h3>
       <div class="role-meta">Jul 2020 — Set 2020</div>
     </div>
     <p class="location">Remoto · Brasil</p>
-    <p class="role-context">Suporte técnico especializado para lojistas em plataforma de e-commerce SaaS, atuando como ponte entre clientes e a equipa de produto.</p>
     <ul class="bullets">
-      <li>Suporte direto a lojistas em configuração e operação de e-commerces na plataforma CartX.</li>
-      <li>Troubleshooting de configurações de loja, integrações de pagamento e fluxos operacionais.</li>
-      <li>Recolha estruturada de feedback de clientes e validação de releases antes de produção (QA assistido).</li>
+      <li>Suporte a lojistas em configuração da plataforma e integrações de pagamento, com recolha de feedback e validação de entregas (QA de apoio).</li>
     </ul>
   </article>
 
   <article>
     <div class="role-line">
-      <div class="role-title">Analista de Suporte de TI (N1/N2) <span class="company">— Softcom Tecnologia</span></div>
+      <h3 class="role-title">Analista de Suporte de TI (N1/N2) <span class="company">— Softcom Tecnologia</span></h3>
       <div class="role-meta">Set 2018 — Mar 2020</div>
     </div>
     <p class="location">João Pessoa e Região · Presencial/Remoto</p>
-    <p class="role-context">Suporte técnico N1/N2 a clientes corporativos: instalação, configuração e manutenção de software e hardware, com escalação estruturada quando necessário.</p>
     <ul class="bullets">
-      <li>Instalação, configuração e manutenção de software corporativo e hardware para clientes empresariais.</li>
-      <li>Troubleshooting de incidentes em primeiro e segundo nível.</li>
-      <li>Formação de utilizadores finais em proteção de dados e uso correto de sistemas.</li>
+      <li>Suporte técnico N1/N2, configuração de sistemas e resolução de incidentes para clientes corporativos.</li>
     </ul>
   </article>
 </section>
@@ -122,54 +113,53 @@
   <h2>Projetos e Iniciativas</h2>
 
   <article>
-    <p class="project-title">ScrapeFlow <span class="status">— SaaS de Inteligência Competitiva (publicado em <a href="https://scrapeflow.app">scrapeflow.app</a>, em evolução contínua)</span></p>
+    <h3 class="project-title">Assistente Conversacional de Finanças Pessoais com IA <span class="status">— projeto pessoal em uso ativo</span></h3>
     <p class="project-desc">
-      Plataforma SaaS para afiliados digitais e gestores de tráfego: monitorização de criativos concorrentes em Meta Ads, análise estrutural de landing pages e organização de inspirações em "Swipe File". Arquitetura split-tier em Oracle Cloud Always Free (dois VPS ARM64 em VCN privada). Embeddings vetoriais via Gemini, faturação (billing) com pagamentos instantâneos (Pix), autenticação reforçada (bcrypt + JWT validado), middleware de paywall, webhooks com raw body, observabilidade desde o dia zero.
-      <br><span class="stack"><strong>Tecnologias:</strong> Next.js 16 · FastAPI · Python · PostgreSQL · pgvector · Redis · ARQ · Docker · Coolify · OCI · GitHub Actions · Sentry · PostHog</span>
+      Assistente multimodal no Telegram que regista e consulta despesas, orçamentos e metas por texto, imagem e áudio (Whisper local), ligado via MCP (40+ ferramentas) a um núcleo financeiro self-hosted em PostgreSQL cifrado e Redis, com guardrails deterministas em código e encaminhamento multi-modelo com fallback.
     </p>
+    <p class="stack"><strong>Tecnologias:</strong> Python · MCP · Hermes Agent · Whisper (STT) · PostgreSQL 16 · Redis · Docker · Oracle Cloud (OCI)</p>
   </article>
 
   <article>
-    <p class="project-title">OneManAgency <span class="status">— framework open-source publicado no npm (v4.1.0, MIT)</span></p>
+    <h3 class="project-title">OneManAgency <span class="status">— framework open-source publicado no npm (v4.2.0, MIT)</span></h3>
     <p class="project-desc">
-      Framework opinativo para orquestração de agentes de IA em qualquer IDE. Transforma Claude Code, Cursor, OpenCode, Windsurf, Aider e mais 8 IDEs numa software factory com 17 personas especializadas. Context Engineering (estado persistido em disco), PIV Loop (Plan-Implement-Validate com /clear entre fases), Tríade de Revisão (CEO-Eng-Design), TDD Iron Law para backend. 9 playbooks testados (SaaS, landing page, automação Python, mobile, chatbot WhatsApp). Cross-IDE, offline-first.
-      <br><span class="stack"><strong>Tecnologias:</strong> Node.js (CLI) · Python · MCP (Context7, Playwright, Sequential Thinking, Memory) · Sistema de Skills · npm</span>
+      CLI open-source que estrutura fluxos de desenvolvimento com agentes de IA em ferramentas como Claude Code, Cursor e OpenCode, com Context Engineering (estado persistido em disco), integração MCP e revisão estruturada de produto, engenharia e design.
     </p>
+    <p class="stack"><strong>Tecnologias:</strong> Node.js (CLI) · Python · MCP · Context Engineering · npm · Git/GitHub</p>
   </article>
 
   <article>
-    <p class="project-title">Plataforma EAD pessoal <span class="status">— projeto técnico de arquitetura serverless</span></p>
+    <h3 class="project-title">K.Compliance V4 <span class="status">— plataforma SaaS em homologação ativa</span></h3>
     <p class="project-desc">
-      Projeto pessoal de organização de estudos explorando arquitetura 100% serverless e custo zero de streaming de vídeo. Proxy Hono com JWT guard, camada de cache e streaming HTTP 206 (Range Requests); Google Drive como CDN de vídeo; Supabase com RLS obrigatório; Vidstack como player.
-      <br><span class="stack"><strong>Tecnologias:</strong> Next.js 16 · Hono · Node.js · Vercel · Google Cloud Run · Supabase RLS · Vidstack</span>
+      Plataforma de GRC, riscos e LGPD para o setor público, em homologação ativa.
     </p>
+    <p class="stack"><strong>Tecnologias:</strong> React 18 · Node.js/Express · Prisma · PostgreSQL 16 · MinIO · Docker</p>
   </article>
 
   <article>
-    <p class="project-title">Automação de Vendas WhatsApp + Meta Ads <span class="status">— em desenvolvimento, projeto colaborativo com sócios</span></p>
+    <h3 class="project-title">SolData <span class="status">— plataforma institucional publicada</span></h3>
     <p class="project-desc">
-      Sistema multi-tenant SaaS para automação de vendas via WhatsApp + Meta Ads. CRM Kanban, multi-tenant com bancos isolados por cliente, bot de IA com deteção de irritação e escalação para atendimento humano, sequências de mensagens humanizadas e A/B testing.
-      <br><span class="stack"><strong>Tecnologias:</strong> Flask · Python · SQLite (WAL) · Evolution API v2 · Google Gemini · Docker · Traefik · n8n · GitHub Actions</span>
+      Plataforma institucional B2B com otimização para pesquisa e IA (GEO), dados estruturados Schema.org e <code>llms.txt</code>.
     </p>
+    <p class="stack"><strong>Tecnologias:</strong> Next.js 16 · Tailwind CSS v4 · Framer Motion · Docker</p>
   </article>
 
   <article>
-    <p class="project-title">ERP Multi-Tenant <span class="status">— em planejamento</span></p>
+    <h3 class="project-title">Plataforma EAD pessoal <span class="status">— projeto técnico de uso privado</span></h3>
     <p class="project-desc">
-      Sistema de gestão para empresários com foco em praticidade operacional, sem complexidade fiscal — modelo white-label preparado para revenda multi-cliente.
+      Plataforma pessoal de estudos com frontend Next.js 16 na Vercel, autenticação e políticas de acesso por linha (RLS) no Supabase e proxy de vídeo Hono em VPS com Coolify integrado à Google Drive API.
     </p>
+    <p class="stack"><strong>Tecnologias:</strong> Next.js 16 · Vercel · Supabase Auth/RLS · Hono · Coolify · Google Drive API</p>
   </article>
 </section>
 
 <section id="workflow">
-  <h2>Fluxo de Trabalho AI-First</h2>
-  <p class="summary" style="margin-bottom: 8px;">Operação técnica baseada em sistema de engenharia, não em uso casual de ferramentas:</p>
+  <h2>Engenharia com IA</h2>
   <ul class="workflow-list">
-    <li><strong>Orquestração de agentes via AionUI</strong> sobre múltiplos terminais paralelos.</li>
-    <li><strong>Estratégia multi-LLM heterogénea via OpenCode</strong> com modelos como DeepSeek, Xiaomi MiMo V2.5 Pro (acesso via programa de builders), Google Gemini e Claude — fallback explícito por custo, latência e capacidade.</li>
-    <li><strong>NotebookLM Context Kit versionado</strong> com Repomix snapshots para contexto persistente entre sessões.</li>
-    <li><strong>Prompts batch-based via docs-gate</strong> para coordenação de alterações em código de produção.</li>
-    <li>Claude Code (CLI) para operações cirúrgicas, Antigravity Desktop para execução agêntica, Perplexity para pesquisa técnica.</li>
+    <li><strong>Desenvolvimento agêntico:</strong> orquestração de agentes e subagentes com Google Antigravity, Claude e OpenCode para planeamento, prototipagem e implementação controlada.</li>
+    <li><strong>Engenharia de contexto:</strong> regras, especificações e decisões versionadas no repositório para preservar contexto entre sessões.</li>
+    <li><strong>Integração via MCP:</strong> ligação de agentes a APIs e serviços reais sob contratos tipados.</li>
+    <li><strong>Guardrails e verificação:</strong> validação determinista, testes automatizados e revisão humana antes de integrar alterações.</li>
   </ul>
 </section>
 
@@ -177,10 +167,18 @@
   <h2>Formação Académica</h2>
 
   <div class="edu-entry">
-    <p class="edu-title">Pós-Graduação em Arquitetura e Gestão de Infraestrutura de TI</p>
-    <p class="edu-meta">Universidade Pitágoras Unopar Anhanguera · Setembro/2025 · 360 horas · Área: Computação e Tecnologias da Informação e Comunicação (TIC)</p>
+    <p class="edu-title">MBA em AI Engineering, Data Platform &amp; LLMOps — em curso</p>
+    <p class="edu-meta">UNIESP Centro Universitário (IESP) · Dezembro/2026 — Novembro/2027 · 360 horas</p>
     <p class="edu-courses">
-      <strong>Disciplinas-chave:</strong> Arquiteturas e Infraestruturas em Nuvem · Automação e Provisionamento de Serviços em Nuvem · Virtualização e Gestão de Datacenter · Gerenciamento e Projetos de Redes · Governança de TI · Tecnologias e Soluções em TI · Gestão Estratégica da Informação
+      <strong>Áreas-chave:</strong> RAG, Sistemas Agênticos, Guardrails, Harness Engineering, LLMOps, Explainable AI (XAI) e Governança de IA.
+    </p>
+  </div>
+
+  <div class="edu-entry">
+    <p class="edu-title">Pós-Graduação em Arquitetura e Gestão de Infraestrutura de TI</p>
+    <p class="edu-meta">Universidade Pitágoras Unopar Anhanguera · Setembro/2025 · 360 horas</p>
+    <p class="edu-courses">
+      <strong>Disciplinas-chave:</strong> Arquiteturas e Infraestruturas em Nuvem · Automação e Provisionamento de Serviços em Nuvem · Virtualização e Gestão de Datacenter · Gerenciamento e Projetos de Redes · Governança de TI
     </p>
   </div>
 
@@ -192,42 +190,24 @@
 
 <section id="tecnologias">
   <h2>Tecnologias e Competências</h2>
-  <div class="stack-grid">
-    <dl>
-      <dt>Cloud e Infraestrutura</dt>
-      <dd>Oracle Cloud (OCI) · Google Cloud Run · Vercel · Hetzner · Docker · Coolify · GitHub Actions · CI/CD · Cloudflare · Linux</dd>
-
-      <dt>Backend</dt>
-      <dd>FastAPI · Flask · Python · SQLAlchemy · Pydantic · Hono · Node.js · Java · Spring Boot · NestJS · REST APIs</dd>
-
-      <dt>Frontend</dt>
-      <dd>Next.js 16 · React 19 · TypeScript · Tailwind v4 · shadcn/ui · Framer Motion</dd>
-
-      <dt>Base de Dados</dt>
-      <dd>PostgreSQL 16 · pgvector · SQLite (WAL) · Redis · ARQ · Supabase RLS · SQL</dd>
-
-      <dt>IA e LLMs</dt>
-      <dd>Multi-LLM Orchestration · Google Gemini SDK · DeepSeek · Xiaomi MiMo · Claude Code · MCP (Model Context Protocol) · RAG · Embeddings · Vector Databases · AionUI · OpenCode · n8n · Dify</dd>
-
-      <dt>Redes</dt>
-      <dd>OSPF · MikroTik RouterOS · OLT/ONU ZTE C650 · NetNumen · NetBox · VLANs · GPON / XGS-PON / FTTX · RGPD</dd>
-
-      <dt>Observabilidade</dt>
-      <dd>Sentry · PostHog · GitHub Actions CI/CD</dd>
-
-      <dt>Pagamentos</dt>
-      <dd>Stripe · APIs de Pagamento (Pix/Asaas)</dd>
-    </dl>
-  </div>
+  <ul class="stack-list">
+    <li><strong>IA, LLMs e Agentes:</strong> Sistemas agênticos (Google Antigravity, Claude, OpenCode, Hermes Agent) · RAG e pesquisa híbrida · MCP (Model Context Protocol) · Engenharia de contexto · Guardrails e OWASP LLM · Google Gemini SDK · Embeddings · Whisper (STT) · n8n</li>
+    <li><strong>Backend, APIs e Dados:</strong> Python · FastAPI · Flask · SQLAlchemy · Pydantic · APIs REST · Webhooks · PostgreSQL 16 (pgvector, pg_trgm) · Redis · SQL · Node.js · TypeScript · Java · Spring Boot · NestJS</li>
+    <li><strong>Frontend e Interfaces:</strong> Next.js 16 · React 19 · Tailwind CSS v4 · painéis operacionais e widgets web</li>
+    <li><strong>Cloud, DevOps e Qualidade:</strong> Docker · Oracle Cloud (OCI) · GitHub Actions (CI/CD) · Cloudflare · Coolify · Vercel · Linux · Git · Pytest · Vitest · Sentry · Observabilidade e logs</li>
+    <li><strong>Infraestrutura e Conformidade:</strong> MikroTik RouterOS · OSPF · GPON/XGS-PON · NetBox · Zabbix · Segurança da informação · LGPD/RGPD</li>
+  </ul>
 </section>
 
 <section id="idiomas">
   <h2>Idiomas</h2>
   <ul class="lang-list">
     <li><strong>Português</strong> Nativo</li>
-    <li><strong>Inglês</strong> Intermédio B2 — leitura técnica e conversação</li>
+    <li><strong>Inglês</strong> Intermédio B2 — leitura técnica e conversação profissional</li>
+    <li><strong>Espanhol</strong> Compreensão de leitura e audição (expressão oral em evolução; disponível para entrevistas em inglês ou português)</li>
   </ul>
 </section>
+</main>
 
 </div>
 </body>
